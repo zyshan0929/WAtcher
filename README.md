@@ -250,13 +250,11 @@ site/                 project page (static HTML)
 ### Citation
 
 ```bibtex
-@misc{shan2026watcher,
-  title={{WAtcher}: Watching Ahead for Safe Robotic Manipulation with Efficient World-Action Models},
-  author={Shan, Ziyu and Ma, Xiao and Yu, Kangrui and Wang, Changjie and
-          Wu, Gaoyuan and Yang, Zaijia and Zhang, Chuanrui and Li, Qirui and
-          Zhang, Yanbo and Wang, Duomin and Wang, Ziwei},
-  year={2026},
-  howpublished={\url{https://zyshan0929.github.io/WAtcher/}}
+@article{shan2026watcher,
+  title={WAtcher: Watching Ahead for Safe Robotic Manipulation with Efficient World-Action Models},
+  author={Shan, Ziyu and Ma, Xiao and Yu, Kangrui and Wang, Changjie and Wu, Gaoyuan and Yang, Zaijia and Zhang, Chuanrui and Li, Qirui and Zhang, Yanbo and Wang, Duomin and others},
+  journal={arXiv preprint arXiv:2611.34124},
+  year={2026}
 }
 ```
 
